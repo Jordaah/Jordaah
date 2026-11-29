@@ -19,4 +19,4 @@
 <img src="https://go-skill-icons.vercel.app/api/icons?i=discord,instagram,x">
 
 <h2>TryHackMe</h2>
-<script src="https://tryhackme.com/badge/t/2a235c7273aec8cd350a7169fad80741fa91ad335fd49659da4534978ebeba5b6f901b9c2c23df042019f663ca661201?theme=dark"></script>
+<img src="https://cdn-images.tryhackme.com/public-profile/Jordaah/badge-dark-6e1dafea8fb4.png" alt="Jordaah's TryHackMe badge." width="400">
