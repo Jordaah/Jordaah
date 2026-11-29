@@ -18,5 +18,5 @@
 <h2>Socials</h2>
 <img src="https://go-skill-icons.vercel.app/api/icons?i=discord,instagram,x">
 
-<h2>TryHackMe/h2>
+<h2>TryHackMe</h2>
 <img src="https://cdn-images.tryhackme.com/public-profile/Jordaah/badge-dark-6e1dafea8fb4.png" alt="Jordaah's TryHackMe badge." width="400">
